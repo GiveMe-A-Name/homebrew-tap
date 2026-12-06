@@ -1,9 +1,9 @@
 class Atc < Formula
   desc "Terminal board for supervising CLI coding agents"
   homepage "https://github.com/GiveMe-A-Name/atc"
-  url "https://github.com/GiveMe-A-Name/atc/releases/download/v0.0.3/atc-0.0.3-darwin-arm64.tar.gz"
-  version "0.0.3"
-  sha256 "188c438f4d30ab87552398f8e7b3e5cc2452e8374e646908d737697c2b6dfad7"
+  url "https://github.com/GiveMe-A-Name/atc/releases/download/v0.0.4/atc-0.0.4-darwin-arm64.tar.gz"
+  version "0.0.4"
+  sha256 "eb248c0961b5719e94121eb234dc9c4224788139072c5596e924e6b98488e4b7"
 
   depends_on :macos
   depends_on arch: :arm64
